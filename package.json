@@ -1,0 +1,27 @@
+{
+  "name": "tcpage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "login.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "firebase": "^12.3.0",
+    "firebase-admin": "^13.5.0",
+    "stripe": "^18.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santisarmientoj/TCpage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/santisarmientoj/TCpage/issues"
+  },
+  "homepage": "https://github.com/santisarmientoj/TCpage#readme"
+}
